@@ -8,7 +8,7 @@ description: >
   buscar vagas, procurar emprego, job search Brazil, estágio, vaga de emprego,
   desenvolvedor júnior, trainee, oportunidades de trabalho.
 context: fork
-enabled: false  # Gupy's terms forbid aggregating or copying the platform (see below): opt in for personal use only
+enabled: true  # opted in by the fork owner for personal, low-volume use; Gupy's terms restrict copying listings (see below)
 allowed-tools: Bash(bun run .agents/skills/gupy-search/cli/src/cli.ts *)
 ---
 
@@ -26,7 +26,7 @@ Gupy's candidate terms of use ("Termos de Uso do Gupy Recrutamento e Seleção",
 "Portal de vagas" among the services they cover, and forbid users to "agregar, copiar ou
 duplicar partes do Gupy Recrutamento e Seleção, incluindo oportunidades de trabalho
 expiradas" (section listing what "É proibido à Pessoa Candidata"; checked 2026-12-07).
-The skill therefore ships `enabled: false`. **Enable it only for your own job search:
+Upstream therefore ships it `enabled: false`; this fork turned it on. **Use it only for your own job search:
 keep volume low, do not republish or store listings in bulk, and do not use it
 commercially.** Run it on your own responsibility.
 

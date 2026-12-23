@@ -125,7 +125,7 @@ data is server-rendered into the HTML. `detail` fetches the page and reads, in o
   01/07/2026 (https://www.gupy.io/termos-de-uso-recrutamento-e-selecao-candidatos, checked
   2026-12-07). They cover the "Portal de vagas" and, under "É proibido à Pessoa Candidata",
   forbid "agregar, copiar ou duplicar partes do Gupy Recrutamento e Seleção, incluindo
-  oportunidades de trabalho expiradas". Hence `enabled: false` and the personal-use-only
+  oportunidades de trabalho expiradas". Hence upstream's `enabled: false` default and the personal-use-only
   scope in `SKILL.md`.
 - User-Agent: `Mozilla/5.0 (compatible; gupy-cli/1.0)`. Both hosts answer it normally
   (checked 2026-11-18).
